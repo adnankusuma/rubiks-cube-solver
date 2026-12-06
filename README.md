@@ -1,6 +1,6 @@
 # Rubik's Cube Solver
 
-An entry for make.fun's "Build the best Rubik's Cube solver" bounty. `main.ts` reads
+An entry for make.fun's "Build the best Rubik's Cube solver, 6 December 2026" bounty ($150 in USDC). `main.ts` reads
 each instance's `cube.txt` (a 54-letter facelet string, Kociemba's order U, R, F, D, L,
 B) and writes `solution.txt` — a space-separated move string in the half-turn metric —
 for every instance in the set.
